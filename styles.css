@@ -26,7 +26,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .site-header nav a[aria-current] { background: #000; color: var(--ice); }
 .strip { display: flex; justify-content: center; align-items: center; gap: .7rem; min-height: 32px; background: var(--teal); font-size: .9375rem; font-weight: 700; }
 .x { width: 30px; }
-.hello { display: grid; grid-template-columns: 200px 1fr; align-items: end; gap: 20px; padding: .4rem .6rem .45rem; font-size: .875rem; color: var(--ice); }
+.hello > p:first-child { white-space: nowrap; }
+.hello { display: grid; grid-template-columns: 220px 1fr; align-items: end; gap: 10px; padding: .4rem .6rem .45rem; font-size: .875rem; color: var(--ice); }
 .stars { display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; color: #fff; font-size: .9375rem; font-weight: 700; letter-spacing: .14em; }
 .stars a { text-decoration: none; }
 .stars a::before { content: "*"; }
@@ -39,6 +40,10 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 #find input { width: 100%; min-width: 0; height: 26px; border: 0; border-radius: 0; padding: 0 .4rem; font: inherit; background: #fff; color: #000; }
 #find button { border: 0; border-radius: 0; background: #fff; color: #000; font: 700 .875rem Verdana, "Clean Sans", sans-serif; padding: 0 .35rem; cursor: pointer; }
 #found:not(:empty) { margin-top: .4rem; font-size: .875rem; }
+.side { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; }
+aside li a[aria-current] { color: #f7e27a; }
+aside li a[aria-current]::before { background: #f7e27a; }
+.to-menu { display: none; }
 aside ul { list-style: none; padding: .45rem .4rem 1rem .8rem; }
 aside li a { display: flex; align-items: baseline; gap: .65rem; padding: .16rem 0; font-size: .875rem; font-weight: 700; text-decoration: none; }
 aside li a::before { content: ""; flex: none; width: 7px; height: 7px; background: var(--ice); }
@@ -143,6 +148,8 @@ footer .studs { height: 48px; }
   #find { padding: .7rem .9rem; }
   #find input, #find button { height: 44px; font-size: 1rem; min-width: 44px; }
   .body { grid-template-columns: 1fr; }
+  .side { position: static; max-height: none; }
+  .to-menu { display: block; position: fixed; right: .8rem; bottom: .8rem; z-index: 2; min-height: 44px; padding: 0 1.1rem; border: 2px solid #000; background: #f7e27a; color: #111; font: 700 .9375rem Verdana, "Clean Sans", sans-serif; }
   aside { order: 1; border: 0; border-top: 2px solid #000; }
   aside ul { columns: 2; }
   aside li { break-inside: avoid; }

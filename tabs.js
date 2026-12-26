@@ -16,6 +16,17 @@ function show(id = location.hash.slice(1)) {
 addEventListener("hashchange", () => { if (location.hash !== "#main") show(); });
 show();
 
+// Mark the chosen section in the side menu.
+function mark() {
+  for (const a of document.querySelectorAll('aside a[href^="#"]')) {
+    if (a.hash === location.hash) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
+  }
+}
+addEventListener("hashchange", mark);
+mark();
+document.querySelector(".to-menu").addEventListener("click", () => document.querySelector("aside").scrollIntoView());
+
 // Search: jump to the first section whose name or text matches.
 const form = document.querySelector("#find");
 form.addEventListener("submit", event => {
