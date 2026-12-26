@@ -120,6 +120,13 @@ footer .studs { height: 48px; }
 .cv-paper ul, .list { margin: .3rem 0; padding-left: 1.2rem; }
 .who { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; }
 .row p + p { margin-top: .6rem; }
+.plan { display: grid; grid-template-columns: 7rem 1fr; gap: .4rem 1rem; margin: 0 0 .8rem; }
+.plan dt { font-weight: 700; color: var(--blood); }
+.plan dd { margin: 0; }
+.f1 { margin-block: 1rem; }
+.f1 caption { text-align: left; font-weight: 700; padding-bottom: .3rem; }
+.bars i.old { background: #8aa6b1; }
+.sport { display: block; width: 100%; max-width: 560px; border: 2px solid #000; }
 .list li + li { margin-top: .3rem; }
 
 @media (max-width: 1110px) { .site-header nav { display: grid; grid-template-columns: repeat(3, 1fr); } .banner i { display: none; } .banner { justify-content: flex-end; } }
@@ -152,6 +159,7 @@ footer .studs { height: 48px; }
   .tucker text { font-size: 19px; }
   .bars, .bars tbody, .bars tr, .bars th, .bars td { display: block; width: auto; }
   .bars th { padding-bottom: 0; }
+  .bars caption { display: block; }
 }
 @media print {
   @page { size: A4; margin: 12mm 14mm; }
