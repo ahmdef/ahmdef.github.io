@@ -106,11 +106,15 @@ footer .studs { height: 48px; }
 .actions button { margin-left: auto; padding: .5rem 1rem; font: 700 .9375rem Verdana, sans-serif; color: #fff; background: var(--blood); border: 0; cursor: pointer; }
 .cv-paper { max-width: 54rem; margin: 0 auto 3rem; padding: clamp(1.4rem, 6vw, 3.5rem); background: #fff; color: #161616; font-size: .9375rem; }
 .cv-paper h1 { font: 700 2.1rem/1.2 Verdana, "DejaVu Sans", sans-serif; margin-bottom: .4rem; }
-.cv-paper section { display: grid; grid-template-columns: 9rem 1fr; gap: .2rem 1.6rem; margin-top: 1.6rem; }
-.cv-paper section > * { grid-column: 2; }
-.cv-paper h2 { grid-column: 1; grid-row: 1 / span 2; font: 700 1rem/1.6 Verdana, "DejaVu Sans", sans-serif; color: var(--blood); }
-.cv-paper h3 { margin: 0; font-size: 1em; }
-.cv-paper h3 + p { margin-bottom: .8rem; }
+.cv-paper section { display: grid; grid-template-columns: 8.5rem 1fr; gap: .2rem 1.4rem; margin-top: 1.4rem; }
+.cv-paper h2 { font: 700 1rem/1.6 Verdana, "Clean Sans", sans-serif; letter-spacing: 0; color: var(--blood); }
+.cv-paper h3 { display: flex; justify-content: space-between; gap: 1rem; margin: 0; font-size: 1em; }
+.cv-paper h3:not(:first-child) { margin-top: .7rem; }
+.cv-paper time { font-weight: 400; white-space: nowrap; }
+.cv-paper ul, .list { margin: .3rem 0; padding-left: 1.2rem; }
+.who { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; }
+.row p + p { margin-top: .6rem; }
+.list li + li { margin-top: .3rem; }
 
 @media (max-width: 1110px) { .site-header nav { display: grid; grid-template-columns: repeat(3, 1fr); } .banner i { display: none; } .banner { justify-content: flex-end; } }
 @media (max-width: 860px) { .window { grid-template-columns: 1fr; padding: 0; } .intro, .goal { padding-inline: .9rem; } .tiles { grid-template-columns: repeat(5, 1fr); } }
@@ -139,15 +143,17 @@ footer .studs { height: 48px; }
   .tile:nth-child(n+9) svg { height: 84px; }
   .tile:nth-child(10) { background: #111; }
   .columns, .cv-paper section { grid-template-columns: 1fr; }
-  .cv-paper section > * { grid-column: 1; }
   .tucker text { font-size: 19px; }
   .bars, .bars tbody, .bars tr, .bars th, .bars td { display: block; width: auto; }
   .bars th { padding-bottom: 0; }
 }
 @media print {
-  @page { margin: 15mm; }
+  @page { size: A4; margin: 12mm 14mm; }
   :root { background: #fff; }
   body::before { display: none; }
   .actions { display: none; }
-  .cv-paper { max-width: none; margin: 0; padding: 0; font-size: 9.5pt; }
+  .cv-paper { max-width: none; margin: 0; padding: 0; font-size: 8.8pt; line-height: 1.42; }
+  .cv-paper h1 { font-size: 17pt; }
+  .cv-paper section { margin-top: 8pt; grid-template-columns: 7.5rem 1fr; }
+  .cv-paper h3:not(:first-child) { margin-top: 4pt; }
 }

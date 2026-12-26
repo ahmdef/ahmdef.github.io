@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV en français | Ahmed El Fanaoui</title>
-  <link rel="stylesheet" href="./styles.css?v=night1">
+  <link rel="stylesheet" href="./styles.css?v=cv1">
 </head>
 <body class="cv-page">
   <nav class="actions" aria-label="CV">
@@ -14,17 +14,47 @@
   </nav>
   <main class="cv-paper">
     <h1>Ahmed El Fanaoui</h1>
-    <p>Élève ingénieur, mathématiques appliquées et informatique</p>
-    <p><a href="mailto:ahmed.elfanaoui@etu.inp-n7.fr">ahmed.elfanaoui@etu.inp-n7.fr</a><br><a href="https://ahmdef.github.io/">ahmdef.github.io</a><br><a href="https://github.com/ahmdef">github.com/ahmdef</a></p>
-    <section><h2>Profil</h2><p>J’étudie les mathématiques et l’informatique à l’ENSEEIHT. Je m’intéresse à l’algèbre linéaire numérique, au calcul scientifique et aux logiciels qui permettent d’évaluer les méthodes numériques.</p></section>
-    <section><h2>Formation</h2><h3>ENSEEIHT, Toulouse INP</h3><p>Cycle ingénieur en mathématiques et informatique</p></section>
-    <section>
-      <h2>Projets sélectionnés</h2>
-      <h3><a href="https://github.com/ahmdef/tensor-low-rank-julia">Approximation tensorielle de rang faible, Julia</a></h3><p>Contribution à l’implémentation dans un projet de calcul scientifique réalisé en binôme à partir de supports fournis par l’école. Création d’une démonstration autonome sur données synthétiques comparant la SVD classique et la SVD randomisée pour une approximation de Tucker.</p>
-      <h3><a href="https://github.com/ahmdef/ide7-compile-run-demo">IDE7, Java et JavaFX</a></h3><p>Développement d’un environnement Java dans une équipe de huit personnes. Responsabilité partagée de l’autocorrection et du flux de compilation et d’exécution. Contributions à l’analyse des erreurs, à l’interface de débogage et aux points d’arrêt.</p>
-      <h3><a href="https://github.com/ahmdef/SIgnal-Processing-Project">Traitement du signal, MATLAB</a></h3><p>Projet scolaire de décodage de messages à différents niveaux de bruit et rapports signal sur bruit.</p>
-    </section>
-    <section><h2>Compétences techniques</h2><p>Julia, Java, JavaFX, MATLAB, Ada, Git. Algèbre linéaire numérique, approximation tensorielle, traitement du signal et analyse des erreurs de compilation.</p></section>
+    <p>Élève ingénieur en mathématiques appliquées et informatique</p>
+    <p class="who"><a href="mailto:ahmed.elfanaoui@etu.inp-n7.fr">ahmed.elfanaoui@etu.inp-n7.fr</a> <a href="https://www.linkedin.com/in/ahmedef/">linkedin.com/in/ahmedef</a> <a href="https://github.com/ahmdef">github.com/ahmdef</a> <a href="https://ahmdef.github.io/">ahmdef.github.io</a></p>
+    <section><h2>Formation</h2><div>
+      <h3><span>ENSEEIHT, Toulouse INP</span><time>2025–2028</time></h3>
+      <p>Diplôme d’ingénieur (niveau master), majeure apprentissage automatique et vision par ordinateur. Toulouse, France.</p>
+      <p>Cours suivis : apprentissage automatique, analyse de données, calcul scientifique, conception d’algorithmes, optimisation, théorie des probabilités, statistiques, algèbre linéaire numérique, équations aux dérivées partielles.</p>
+      <p>À venir : apprentissage profond, apprentissage par renforcement, apprentissage statistique, calcul distribué.</p>
+      <h3><span>Classes préparatoires Al Qalam</span><time>2023–2025</time></h3>
+      <p>Classes préparatoires aux grandes écoles, spécialité mathématiques. Agadir, Maroc. GPA 4,00/4,00.</p>
+    </div></section>
+    <section><h2>Expérience</h2><div>
+      <h3><span>Stagiaire de recherche, École normale supérieure Paris-Saclay</span><time>juin–août 2026</time></h3>
+      <p>Méthodes randomisées pour le partitionnement de graphes. Centre Borelli, chaire IdAML (Industrial Data Analytics and Machine Learning). Encadrant : Dr Argyris Kalogeratos.</p>
+      <ul><li>Développement d’un pipeline Python pour le partitionnement local de graphes et l’initialisation de k-means par filtration.</li><li>Implémentation de quatre stratégies de croissance de graines (Ratio, Closest, Farthest et D²-sampling) et évaluation de la récupération des groupes.</li><li>Analyse de 1 188 trajectoires et 1 650 extractions sur 11 configurations synthétiques.</li><li>Comparaison de critères d’arrêt et de PageRank sur des données gaussiennes à recouvrement modéré : score F1 moyen de 0,969 avec l’arrêt par conductance, contre 0,843 avec l’arrêt par score natif.</li><li>Comparaison de l’initialisation avec k-means++ sur 1 800 essais : qualité des partitions et coût de calcul.</li></ul>
+      <p>Python, NumPy, SciPy, scikit-learn.</p>
+    </div></section>
+    <section><h2>Projets</h2><div>
+      <h3><a href="https://github.com/ahmdef/tensor-low-rank-julia">Compression de tenseurs, Julia</a></h3>
+      <p>Projet en binôme. Application de la HOSVD pour la décomposition de Tucker et mesure de l’erreur de reconstruction.</p>
+      <h3><a href="https://github.com/ahmdef/ide7-compile-run-demo">IDE7, JavaFX</a></h3>
+      <p>Éditeur Java développé par une équipe de huit : complétion de code, compilation et exécution, débogage, diagrammes de classes UML. Responsabilité partagée de l’autocorrection et de la compilation et exécution.</p>
+      <h3>Réseaux de neurones, Python et NumPy</h3>
+      <p>Implémentation de la rétropropagation et de la descente de gradient stochastique par mini-lots.</p>
+      <h3>Classification bayésienne, Python</h3>
+      <p>Comparaison de classifieurs par maximum de vraisemblance et MAP sur des caractéristiques d’images de test.</p>
+    </div></section>
+    <section><h2>Compétences</h2><div>
+      <p><b>Programmation :</b> Python (maîtrise) ; C++, Julia, Java, Ada, SQL (notions pratiques)</p>
+      <p><b>Outils :</b> NumPy, SciPy, scikit-learn, Jupyter, LaTeX</p>
+      <p><b>Langues :</b> français (langue maternelle), anglais (courant), allemand (débutant)</p>
+    </div></section>
+    <section><h2>Distinctions</h2><div>
+      <h3><span>Bourse d’excellence Major du gouvernement français</span><time>2025–2028</time></h3>
+      <p>Classé parmi les 5 % meilleurs candidats internationaux aux grandes écoles françaises.</p>
+      <h3><span>Bourse nationale du mérite Major du gouvernement marocain</span><time>2025–2028</time></h3>
+      <p>Attribuée pour d’excellents résultats aux concours d’entrée.</p>
+    </div></section>
+    <section><h2>Bénévolat</h2><div>
+      <h3><span>Math&amp;Maroc</span><time>2024–2026</time></h3>
+      <p>Organisation d’événements scientifiques pour des lycéens issus de milieux défavorisés au Maroc.</p>
+    </div></section>
   </main>
 </body>
 </html>
