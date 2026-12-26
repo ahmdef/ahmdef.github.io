@@ -102,7 +102,13 @@ th { text-align: left; font-weight: 400; }
 footer .studs { height: 48px; }
 
 .cv-paper { position: relative; }
-.actions { color: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; max-width: 54rem; margin: 0 auto; padding: 1.2rem; }
+.back { padding: .55rem 1.1rem; background: #fff; color: #161616; font-weight: 700; text-decoration: none; }
+.back:hover { background: #f7e27a; }
+.save { margin-left: auto; padding: .55rem 1.1rem; background: var(--blood); font-weight: 700; text-decoration: none; }
+.cv-sheet { position: relative; max-width: 54rem; margin: 0 auto 3rem; background: #fff; }
+.cv-sheet img { display: block; width: 100%; height: auto; }
+.cv-sheet a { position: absolute; }
+.actions { position: sticky; top: 0; z-index: 1; background: #4b2f7d; color: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; max-width: 54rem; margin: 0 auto; padding: 1.2rem; }
 .actions button { margin-left: auto; padding: .5rem 1rem; font: 700 .9375rem Verdana, sans-serif; color: #fff; background: var(--blood); border: 0; cursor: pointer; }
 .cv-paper { max-width: 54rem; margin: 0 auto 3rem; padding: clamp(1.4rem, 6vw, 3.5rem); background: #fff; color: #161616; font-size: .9375rem; }
 .cv-paper h1 { font: 700 2.1rem/1.2 Verdana, "DejaVu Sans", sans-serif; margin-bottom: .4rem; }
